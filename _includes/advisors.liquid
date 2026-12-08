@@ -1,0 +1,3 @@
+{%- for advisor in site.data.academic.advisors -%}
+  <a href="{{ advisor.url }}">{{ advisor.name }}</a>{% unless forloop.last %} and {% endunless %}
+{%- endfor -%}

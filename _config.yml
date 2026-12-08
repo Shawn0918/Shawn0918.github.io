@@ -1,32 +1,200 @@
-# REQUIRED CHANGES
-# Edit next line to provide your own name.
-title: Shisen Yue | Professional Portfolio
-# Edit next line, replacing 'techfolios' with your github username
-url: "https://Shawn0918.github.io"
-# Edit next line so that baseurl is "" if your repo is <username>.github.io
-baseurl: ""
-
-# OPTIONAL CHANGES
-## Specify the theme using any of the css files in css/techfolio-theme
-techfolio-theme: skyblue.css
-## Specify the formatting for triple backquote code sections.
-rouge-theme: github.css
-
-# DON'T CHANGE THE FOLLOWING (unless you know what you're doing)
+# al-folio runtime versions are pinned in Gemfile.
+title: blank
+first_name: Shisen
+middle_name: ''
+last_name: Yue
+description: Shisen Yue is a third-year PhD student in Cognitive Science at Johns Hopkins University, advised by John Hale
+  and Jennifer Hu. Research in computational psycholinguistics and natural language processing.
+url: https://shawn0918.github.io
+baseurl: ''
+lang: en
+timezone: America/New_York
+icon: favicon.ico
+keywords: Shisen Yue, cognitive science, computational psycholinguistics, natural language processing, Johns Hopkins University
+contact_note: The best way to reach me is by email.
+footer_text: Powered by <a href="https://jekyllrb.com/">Jekyll</a> and <a href="https://github.com/alshedivat/al-folio">al-folio</a>.
+  Hosted on GitHub Pages.
+theme: al_folio_core
+al_folio:
+  api_version: 1
+  style_engine: tailwind
+  tailwind:
+    version: 4.1.18
+    preflight: false
+    css_entry: assets/tailwind/app.css
+  distill:
+    engine: distillpub-template
+    source: al-org-dev/distill-template#al-folio
+    allow_remote_loader: false
+  features:
+    cv:
+      enabled: false
+    distill:
+      enabled: false
+  compat:
+    bootstrap:
+      enabled: false
+navbar_fixed: true
+footer_fixed: false
+max_width: 960px
+last_updated: true
+back_to_top: false
+search_enabled: false
+bib_search: true
+enable_darkmode: true
+enable_masonry: false
+enable_navbar_social: false
+enable_progressbar: false
+enable_publication_thumbnails: true
+enable_publication_badges:
+  altmetric: false
+  dimensions: false
+  google_scholar: false
+  inspirehep: false
+enable_video_embedding: false
+max_author_limit: 8
+serve_og_meta: true
+serve_schema_org: true
+og_image: /assets/img/shisen-yue.png
+analytics:
+  google: G-Z9MML7RXR2
 markdown: kramdown
+highlighter: rouge
 kramdown:
-  hard_wrap: false
   input: GFM
   syntax_highlighter: rouge
 strict_front_matter: true
-mathjax: true
-exclude:
-  - Gemfile
-  - Gemfile.lock
-  - LICENSE
-  - README.md
 include:
-  - .nojekyll
-  - _data
+- _pages
+exclude:
+- Gemfile
+- Gemfile.lock
+- README.md
+- LICENSE.md
+- LICENSE-al-folio
+- THIRD_PARTY_NOTICES.md
+- script
+- vendor
+- docs
+collections:
+  news:
+    output: true
+  projects:
+    output: true
+    permalink: /projects/:name/
+  essays:
+    output: true
+    permalink: /essays/:name/
+defaults:
+- scope:
+    path: ''
+    type: news
+  values:
+    layout: page
+- scope:
+    path: ''
+    type: projects
+  values:
+    layout: page
+- scope:
+    path: ''
+    type: essays
+  values:
+    layout: page
+- scope:
+    path: assets
+  values:
+    sitemap: false
+- scope:
+    path: resources
+  values:
+    sitemap: false
+- scope:
+    path: img
+  values:
+    sitemap: false
 plugins:
-  - jekyll-gist
+- al_folio_core
+- al_icons
+- al_citations
+- al_analytics
+- jekyll-3rd-party-libraries
+- jekyll-cache-bust
+- jekyll-regex-replace
+- jekyll/scholar
+- jekyll-sitemap
+- jekyll-socials
+- jekyll-redirect-from
+sass:
+  style: compressed
+imagemagick:
+  enabled: false
+lazy_loading_images: true
+scholar:
+  last_name:
+  - Yue
+  first_name:
+  - Shisen
+  - S.
+  style: apa
+  locale: en
+  source: /_bibliography/
+  bibliography: papers.bib
+  bibliography_template: bib
+  bibtex_filters:
+  - latex
+  - smallcaps
+  - superscript
+  replace_strings: true
+  join_strings: true
+  details_dir: bibliography
+  details_link: Details
+  query: '@*'
+  group_by: year
+  group_order: descending
+  sort_by: year,month
+  order: descending
+filtered_bibtex_keywords:
+- abbr
+- abstract
+- additional_info
+- altmetric
+- annotation
+- arxiv
+- award
+- award_name
+- bibtex_show
+- blog
+- code
+- dimensions
+- eprint
+- google_scholar_id
+- hal
+- html
+- inspirehep_id
+- pdf
+- pmid
+- poster
+- preview
+- selected
+- slides
+- supp
+- video
+- website
+third_party_libraries:
+  download: false
+  fontawesome:
+    integrity:
+      css: sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=
+    url:
+      css: https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@{{version}}/css/all.min.css
+    version: 7.2.0
+  academicons:
+    integrity:
+      css: sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=
+    url:
+      css: https://cdn.jsdelivr.net/npm/academicons@{{version}}/css/academicons.min.css
+    version: 1.9.5
+  google_fonts:
+    url:
+      fonts: https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap

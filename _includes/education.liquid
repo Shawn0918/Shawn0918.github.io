@@ -1,0 +1,26 @@
+<section>
+  <h3>{{ site.data.academic.university }}</h3>
+  <p><strong>PhD in Cognitive Science</strong> · {{ site.data.academic.phd_start }}–present<br>
+  Currently a {{ site.data.academic.role }}, advised by {% include advisors.liquid %}.</p>
+  <p>Representative coursework:</p>
+  <ul>
+    {% for course in site.data.academic.coursework %}<li>{{ course }}</li>{% endfor %}
+  </ul>
+</section>
+<section>
+  <h3>Shanghai Jiao Tong University</h3>
+  <p><strong>B.A. in Linguistics</strong> · 2020–2024<br>
+  Concentration in computational linguistics. Advised by <a href="https://huhailinguist.github.io/">Hai Hu</a>.<br>
+  GPA: 88.4/100. Academic Progress Award (top 10%).</p>
+  <details>
+    <summary>Selected undergraduate coursework and grades</summary>
+    <ul>
+      <li>Introduction to Syntax: 97/100; Introduction to Semantics: 91/100; Phonetics and Phonology: 90/100.</li>
+      <li>Language and Cognition: 93/100; Language Data and Python Techniques: 92/100; Introduction to English Linguistics: 92/100.</li>
+      <li>Research Methods in Linguistics: 90/100; Language Acquisition: A.</li>
+      <li>Design and Analysis of Algorithms: 97/100; Thinking and Approach of Programming: 92/100; Reinforcement Learning: 95/100.</li>
+      <li>Data Structure: A; Machine Learning: A; C++ Programming (UCB Extension): A; Machine Learning (UCLA Extension): A+.</li>
+      <li>Probability and Statistics: 97/100; Calculus: 96/100.</li>
+    </ul>
+  </details>
+</section>

@@ -1,0 +1,25 @@
+# Shared by the About, CV, and Teaching pages.
+role: third-year PhD student
+department: Department of Cognitive Science
+department_url: https://cogsci.jhu.edu/
+university: Johns Hopkins University
+university_url: https://www.jhu.edu/
+advisors:
+  - name: John Hale
+    url: https://cogsci.jhu.edu/directory/john-t-hale/
+  - name: Jennifer Hu
+    url: https://www.jenniferhu.org/
+phd_start: 2024
+coursework:
+  - Natural Language Processing
+  - Deep Learning and Cognitive Neuroscience
+  - Seminar in Grammar Formalism
+teaching:
+  - Cognitive Neuroscience
+  - Sociophonetics
+  - Language and Mind
+interests:
+  - Computational psycholinguistics
+  - Natural language processing
+  - Cognitive modeling
+  - Syntax, semantics, and pragmatics
